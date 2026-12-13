@@ -1,0 +1,15 @@
+GERMAX — site institucional revisado
+
+Como visualizar:
+1. Extraia o ZIP.
+2. Abra index.html em um navegador moderno.
+
+O site é estático e responsivo. O formulário direciona a solicitação ao WhatsApp, conforme a estrutura existente.
+Antes de publicar:
+- Substituir/confirmar a logomarca com o arquivo-mestre oficial, caso a imagem atual não seja a versão aprovada.
+- Validar o número de registro SUSEP e o texto legal definitivo com o responsável técnico.
+- Revisar a Política de Privacidade e a configuração de cookies/LGPD.
+- Confirmar horários de atendimento e eventuais dados adicionais.
+- Conferir imagens e links externos no ambiente de hospedagem.
+
+Identidade aplicada conforme briefing: preto #111111, dourado #B78A3C, dourado claro #D5B06A, marfim #F6F2EA e cinza #6E6E6E; títulos Cormorant Garamond e interface Manrope.
